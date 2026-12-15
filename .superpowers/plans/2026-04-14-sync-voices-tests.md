@@ -95,7 +95,7 @@ it('appends a missing voice entry and prints its key to stdout', () => {
 
 ### Includes preceding comments with the appended entry
 
-The `aru_09` block in `voices.example.yaml` has `## ` comment lines above it.
+The `aru_09` block in `voices.example.yaml` has `##` comment lines above it.
 They should appear in the appended text.
 
 ```typescript
