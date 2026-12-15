@@ -61,3 +61,6 @@ voices.yaml
 # Logs
 *.log
 npm-debug.log*
+
+# Superpowers brainstorm session files (specs, plans and sdd stay trackable)
+.superpowers/brainstorm/
